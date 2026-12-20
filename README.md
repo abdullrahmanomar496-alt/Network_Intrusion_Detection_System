@@ -140,7 +140,7 @@ python -m venv .venv
 On Windows:
 
 ```bash
-.venv\Scripts\activate
+.\.venv\Scripts\Activate.ps1
 ```
 
 ### 4. Install dependencies
