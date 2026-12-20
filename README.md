@@ -79,6 +79,27 @@ The original Random Forest is retained as the final application model because th
 Permutation importance is calculated for the Random Forest using a 5,000-row sample from the test features, with Macro F1 as the scoring metric.
 
 > Note: The traffic totals and attack percentages shown in the Streamlit dashboard describe predictions for the uploaded file. They are not model accuracy or ground-truth evaluation metrics.
+## Application Screenshots
+
+### 1. Main Interface
+The application provides a simple interface for uploading network traffic CSV files.
+
+![Main Interface](screenshots/home.png)
+
+### 2. Uploaded Network Traffic
+Users can preview the uploaded network traffic data before reviewing the prediction results.
+
+![Uploaded Data](screenshots/uploaded_data.png)
+
+### 3. Traffic Analysis Dashboard
+The dashboard displays total traffic, normal traffic, detected attacks, attack percentage, and the distribution of predicted traffic categories.
+
+![Traffic Analysis Dashboard](screenshots/dashboard.png)
+
+### 4. Prediction Results
+Users can review the prediction results, download them as a CSV file, and view the network security status.
+
+![Prediction Results](screenshots/prediction_results.png) 
 
 ## Streamlit Application
 
